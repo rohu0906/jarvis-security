@@ -1,0 +1,5 @@
+bin/
+*.log
+.env
+api_keys.json
+/tmp/

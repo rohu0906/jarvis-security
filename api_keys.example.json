@@ -1,0 +1,17 @@
+[
+  {
+    "key": "REPLACE_WITH_A_LONG_RANDOM_ADMIN_KEY",
+    "owner": "rox-admin",
+    "role": "admin"
+  },
+  {
+    "key": "REPLACE_WITH_A_LONG_RANDOM_ANALYST_KEY",
+    "owner": "rox-analyst",
+    "role": "analyst"
+  },
+  {
+    "key": "REPLACE_WITH_A_LONG_RANDOM_READONLY_KEY",
+    "owner": "some-dashboard",
+    "role": "readonly"
+  }
+]
